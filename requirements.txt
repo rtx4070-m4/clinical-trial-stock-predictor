@@ -1,0 +1,43 @@
+# Clinical Trial Stock Predictor – Python dependencies
+# Compatible with Python 3.10+
+
+# ── Data & numerics ────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# ── Machine learning ───────────────────────────────────────────────────────────
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+joblib>=1.2.0
+
+# ── Deep learning ──────────────────────────────────────────────────────────────
+tensorflow>=2.13.0
+# Alternative: tensorflow-cpu>=2.13.0  # for CPU-only environments
+
+# ── NLP / transformers ─────────────────────────────────────────────────────────
+transformers>=4.35.0
+datasets>=2.14.0
+tokenizers>=0.15.0
+torch>=2.0.0           # Required by transformers (CPU wheel is fine)
+
+# ── Clinical trials API ────────────────────────────────────────────────────────
+pytrials>=0.3.0
+
+# ── Stock data ─────────────────────────────────────────────────────────────────
+yfinance>=0.2.31
+
+# ── Dashboard ──────────────────────────────────────────────────────────────────
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+tqdm>=4.65.0
+requests>=2.28.0
+python-dateutil>=2.8.0
+
+# ── Optional: notebook support ────────────────────────────────────────────────
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
